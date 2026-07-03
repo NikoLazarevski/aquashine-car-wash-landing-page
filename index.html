@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AquaShine Car Wash | Austin, Texas Landing Page</title>
+    <meta
+      name="description"
+      content="A modern portfolio landing page for a fictional Austin, Texas car wash offering express washes, interior detailing, ceramic protection, and monthly wash plans."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="top-bar__inner">
+        <span><i data-lucide="clock-3"></i> Open Daily</span>
+        <span><i data-lucide="timer"></i> 7:00 AM - 7:00 PM</span>
+        <span><i data-lucide="sparkles"></i> Free Vacuum with Premium Wash</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-shell">
+        <a class="brand" href="#home" aria-label="AquaShine home">
+          <span class="brand__mark"></span>
+          <span>
+            <strong>AquaShine</strong>
+            <small>Car Wash</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#membership">Membership</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="btn btn--primary header-cta" href="#booking">Book a Wash</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img
+          class="hero__image"
+          src="assets/images/hero-audi-a4-foam.png"
+          alt="White Audi sedan being foam washed in a premium car wash bay"
+        />
+        <div class="hero__shade"></div>
+        <div class="container hero__content">
+          <div class="hero__copy">
+            <p class="eyebrow">Premium Car Care in Austin, Texas</p>
+            <h1>Keep Your Car Clean for the Austin Drive.</h1>
+            <p>
+              A fast, polished car wash experience for Austin drivers. From
+              weekday express washes to deep interior details, AquaShine keeps
+              your ride ready for South Congress, Zilker, and the Hill Country.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#booking">Book Your Wash</a>
+              <a class="btn btn--ghost" href="#services">View Packages</a>
+            </div>
+          </div>
+
+          <div class="trust-row" aria-label="AquaShine highlights">
+            <div class="trust-item">
+              <i data-lucide="star"></i>
+              <span><strong>4.9/5</strong> Local Rating</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="car-front"></i>
+              <span><strong>15,000+</strong> Cars Washed</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="leaf"></i>
+              <span><strong>Water-Smart</strong> Products</span>
+            </div>
+            <div class="trust-item">
+              <i data-lucide="clock"></i>
+              <span><strong>18 Minutes</strong> Average Wash Time</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Car Wash Packages Built for Austin Roads</h2>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <i data-lucide="car"></i>
+              <h3>Express Wash</h3>
+              <p class="price">$12</p>
+              <ul>
+                <li>Exterior foam wash</li>
+                <li>Wheel rinse</li>
+                <li>Spot-free rinse</li>
+                <li>Tire shine</li>
+              </ul>
+            </article>
+
+            <article class="service-card service-card--featured">
+              <span class="tag">Most Popular</span>
+              <i data-lucide="sparkles"></i>
+              <h3>Premium Wash</h3>
+              <p class="price">$24</p>
+              <ul>
+                <li>Everything in Express</li>
+                <li>Interior vacuum</li>
+                <li>Dash and console wipe-down</li>
+                <li>Glass cleaning</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <i data-lucide="armchair"></i>
+              <h3>Interior Detail</h3>
+              <p class="price">$89</p>
+              <ul>
+                <li>Deep vacuuming</li>
+                <li>Seat and carpet shampoo</li>
+                <li>Door jamb cleaning</li>
+                <li>Odor refresh</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <i data-lucide="shield-check"></i>
+              <h3>Ceramic Protection</h3>
+              <p class="price">$299</p>
+              <ul>
+                <li>Paint decontamination</li>
+                <li>Hydrophobic coating</li>
+                <li>UV protection</li>
+                <li>Gloss protection up to 6 months</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="section-action">
+            <a class="btn btn--primary" href="#contact">Ask About Service Times</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="why-section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Why Austin Drivers Keep Coming Back</h2>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-item">
+              <i data-lucide="gauge"></i>
+              <div>
+                <h3>Quick Turnarounds</h3>
+                <p>Most washes are finished in under 20 minutes, so you can get back on Mopac or I-35 fast.</p>
+              </div>
+            </article>
+            <article class="why-item">
+              <i data-lucide="spray-can"></i>
+              <div>
+                <h3>Touch-Safe Equipment</h3>
+                <p>Microfiber systems and high-pressure rinses help remove dust, pollen, and road grime.</p>
+              </div>
+            </article>
+            <article class="why-item">
+              <i data-lucide="leaf"></i>
+              <div>
+                <h3>Water-Smart Cleaning</h3>
+                <p>Modern wash systems and biodegradable products support cleaner cars with less waste.</p>
+              </div>
+            </article>
+            <article class="why-item">
+              <i data-lucide="sofa"></i>
+              <div>
+                <h3>Comfortable Waiting Area</h3>
+                <p>Relax with Wi-Fi, cold water, phone charging, and a clear view of the wash bay.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="gallery">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Real-World Clean</h2>
+            <p>From dusty commutes to full detailing transformations.</p>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="result-card">
+              <img src="assets/images/gallery-suv-before-after.png" alt="Muddy SUV transformed into a glossy cleaned SUV" />
+              <figcaption>Weekend trail dust removed</figcaption>
+            </figure>
+            <figure class="result-card">
+              <img src="assets/images/gallery-interior-before-after.png" alt="Dirty car interior restored to a clean premium cabin" />
+              <figcaption>Interior reset</figcaption>
+            </figure>
+            <figure class="result-card">
+              <img src="assets/images/gallery-ceramic-shine.png" alt="Black premium sedan with ceramic coating and water beading" />
+              <figcaption>Ceramic gloss finish</figcaption>
+            </figure>
+            <figure class="result-card">
+              <img src="assets/images/gallery-wheel-restoration.png" alt="Dirty alloy wheel restored to a clean polished finish" />
+              <figcaption>Brake dust cleanup</figcaption>
+            </figure>
+          </div>
+
+          <div class="section-action">
+            <a class="btn btn--primary" href="#booking">Schedule a Detail</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="membership" id="membership">
+        <div class="membership__glow"></div>
+        <div class="container membership__inner">
+          <div class="membership__copy">
+            <h2>Wash More. Pay Less.</h2>
+          </div>
+
+          <div class="membership-card">
+            <span class="membership-card__badge membership-card__badge--silver">
+              <i data-lucide="award"></i>
+            </span>
+            <h3>Silver Membership</h3>
+            <p class="membership-price">$39 <span>/ month</span></p>
+            <ul>
+              <li>4 Premium Washes</li>
+              <li>Priority lane access</li>
+              <li>10% detail discount</li>
+            </ul>
+          </div>
+
+          <div class="membership-card membership-card--gold">
+            <span class="membership-card__badge membership-card__badge--gold">
+              <i data-lucide="crown"></i>
+            </span>
+            <h3>Gold Membership</h3>
+            <p class="membership-price">$69 <span>/ month</span></p>
+            <ul>
+              <li>Unlimited Express Washes</li>
+              <li>4 Premium Washes</li>
+              <li>Free interior fragrance</li>
+              <li>15% detail discount</li>
+            </ul>
+          </div>
+
+          <div class="membership__action">
+            <a class="btn btn--primary" href="#booking">Join the Wash Club</a>
+            <p>No contracts. Cancel anytime.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="reviews">
+        <div class="container">
+          <div class="section-heading">
+            <h2>What Customers Say</h2>
+          </div>
+
+          <div class="review-grid">
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>&ldquo;Perfect stop after a dusty weekend outside Austin. My SUV looked new again in less than half an hour.&rdquo;</p>
+              <div class="reviewer">
+                <span class="avatar">JM</span>
+                <strong>- Jordan M.</strong>
+              </div>
+            </article>
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>&ldquo;Friendly team, clean lobby, and they actually get the cup holders and door pockets right.&rdquo;</p>
+              <div class="reviewer">
+                <span class="avatar">AT</span>
+                <strong>- Avery T.</strong>
+              </div>
+            </article>
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p>&ldquo;The monthly wash club is worth it during pollen season. Quick, consistent, and easy to use.&rdquo;</p>
+              <div class="reviewer">
+                <span class="avatar">CW</span>
+                <strong>- Casey W.</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="offer">
+        <img src="assets/images/offer-water-drops.png" alt="" aria-hidden="true" />
+        <div class="container offer__inner">
+          <div>
+            <p class="offer__label">20% Off</p>
+            <h2>First Wash? Save 20% Today.</h2>
+            <p>Use code <strong>AUSTIN20</strong> when you book your first wash.</p>
+          </div>
+          <a class="btn btn--primary" href="#booking">Claim Discount</a>
+        </div>
+      </section>
+
+      <section class="section section--light contact-faq" id="contact">
+        <div class="container contact-faq__grid">
+          <div class="visit">
+            <h2>Visit AquaShine</h2>
+            <div class="contact-list">
+              <p><i data-lucide="map-pin"></i> Austin, TX 78704</p>
+              <p><i data-lucide="clock"></i> Monday - Sunday<br />7:00 AM - 7:00 PM</p>
+              <p><i data-lucide="phone"></i> <a href="tel:+15125550148">(512) 555-0148</a></p>
+              <p><i data-lucide="mail"></i> <a href="mailto:hello@aquashine.example">hello@aquashine.example</a></p>
+            </div>
+          </div>
+
+          <div class="map-preview" aria-label="Generic map preview for Austin, Texas 78704">
+            <iframe
+              title="Generic Austin, Texas map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Austin%2C%20TX%2078704&output=embed"
+            ></iframe>
+          </div>
+
+          <div class="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+              <button class="faq-item" type="button" aria-expanded="false">
+                <span>How long does a wash take?</span>
+                <i data-lucide="chevron-down"></i>
+              </button>
+              <div class="faq-panel">
+                <p>Express and Premium washes usually take 15 to 25 minutes. Full details vary by vehicle condition.</p>
+              </div>
+
+              <button class="faq-item" type="button" aria-expanded="false">
+                <span>Do I need an appointment?</span>
+                <i data-lucide="chevron-down"></i>
+              </button>
+              <div class="faq-panel">
+                <p>Walk-ins are welcome, and advance bookings help us reserve time for interior and ceramic services.</p>
+              </div>
+
+              <button class="faq-item" type="button" aria-expanded="false">
+                <span>Are your products safe for ceramic coatings?</span>
+                <i data-lucide="chevron-down"></i>
+              </button>
+              <div class="faq-panel">
+                <p>Yes. The wash process uses pH-balanced products designed for modern clear coats and protected finishes.</p>
+              </div>
+
+              <button class="faq-item" type="button" aria-expanded="false">
+                <span>How can I pay?</span>
+                <i data-lucide="chevron-down"></i>
+              </button>
+              <div class="faq-panel">
+                <p>Cash, cards, and contactless tap-to-pay options are accepted for wash and detail services.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta" id="booking">
+        <img src="assets/images/cta-audi-headlight.png" alt="" aria-hidden="true" />
+        <div class="container final-cta__inner">
+          <div>
+            <h2>Bring Back That Freshly Detailed Feeling.</h2>
+            <p>Fast service, clean results, and a shine built for Austin sunshine.</p>
+          </div>
+          <a class="btn btn--primary" href="tel:+15125550148">Call (512) 555-0148</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <a class="brand brand--footer" href="#home" aria-label="AquaShine home">
+            <span class="brand__mark"></span>
+            <span>
+              <strong>AquaShine</strong>
+              <small>Car Wash</small>
+            </span>
+          </a>
+          <p>
+            A modern landing page concept for a fictional Austin car wash,
+            designed to showcase responsive web design, service packaging, and
+            conversion-focused content.
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#services">Services</a>
+          <a href="#membership">Membership</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <a href="tel:+15125550148">(512) 555-0148</a>
+          <a href="mailto:hello@aquashine.example">hello@aquashine.example</a>
+          <span>Austin, TX 78704</span>
+        </div>
+
+        <div>
+          <h3>Socials</h3>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i> Instagram</a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i> Facebook</a>
+          <a href="#" aria-label="TikTok"><i data-lucide="music-2"></i> TikTok</a>
+        </div>
+      </div>
+      <p class="footer__disclaimer">
+        &ldquo;This website is a portfolio example created for demonstration purposes. AquaShine is not a real business.&rdquo;
+      </p>
+      <div class="footer__bottom">&copy; 2026 AquaShine Car Wash. Portfolio demonstration only.</div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
